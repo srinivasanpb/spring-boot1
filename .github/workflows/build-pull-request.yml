@@ -21,7 +21,7 @@ jobs:
           java-version: '17'
           distribution: 'liberica'
       - name: Check Out
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Validate Gradle Wrapper
         uses: gradle/actions/wrapper-validation@d156388eb19639ec20ade50009f3d199ce1e2808 # v4.1.0
       - name: Set Up Gradle
